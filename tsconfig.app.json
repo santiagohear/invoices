@@ -7,7 +7,13 @@
     "types": []
   },
   "include": [
-    "src/**/*.ts"
+    "src/**/*.ts",
+    "src/app/models/product.model.ts", 
+    "src/app/models/invoice.model.ts", 
+    "src/app/models/invoice-detail.model.ts",
+    "src/app/models/customer.model.ts", 
+    "src/app/models/tipo-cliente.model.ts",
+    "src/app/services/invoice.service",
   ],
   "exclude": [
     "src/**/*.spec.ts"
